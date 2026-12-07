@@ -5,10 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Amira Gym | Villa Carmela, Tucumán</title>
   <meta name="description" content="Amira Gym en Villa Carmela. Entrenamiento personalizado, profesores capacitados y mini bar. Av. Los Sauces 161.">
+  <meta name="theme-color" content="#e4006d">
   <link rel="icon" href="img/logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -17,7 +18,7 @@
     <nav class="contenedor">
       <a href="#inicio" class="logo-nav">
         <img src="img/logo.png" alt="Logo Amira Gym">
-        <span class="dorado">AMIRA GYM</span>
+        <span>AMIRA <span class="acento">GYM</span></span>
       </a>
       <button class="hamburguesa" id="hamburguesa" aria-label="Abrir menú">☰</button>
       <ul class="menu" id="menu">
@@ -26,42 +27,63 @@
         <li><a href="#promo">Promo</a></li>
         <li><a href="#beneficios">Beneficios</a></li>
         <li><a href="#ubicacion">Ubicación</a></li>
+        <li><a href="https://ig.me/m/amira_gymcenter" target="_blank" rel="noopener" class="btn btn-negro">Escribinos</a></li>
       </ul>
     </nav>
   </header>
 
   <!-- HERO -->
   <section class="hero" id="inicio">
-    <div class="contenedor">
-      <img src="img/logo.png" alt="Amira Gym" class="hero-logo">
-      <span class="etiqueta">📍 Villa Carmela · Tucumán</span>
-      <h1>Tu nuevo desafío <span class="dorado">comienza acá</span></h1>
-      <p>No entrenes solo para cambiar tu cuerpo. Entrená para descubrir todo lo que sos capaz de lograr. 💪🖤</p>
+    <div class="hero-texto">
+      <span class="etiqueta"><span></span> Villa Carmela · Tucumán</span>
+      <h1>Tu nuevo<br><span class="contorno">desafío</span><br><span class="acento">comienza acá</span></h1>
+      <p>No entrenes solo para cambiar tu cuerpo. Entrená para descubrir todo lo que sos capaz de lograr.</p>
       <div class="hero-botones">
-        <a href="#planes" class="btn btn-dorado">Ver planes</a>
-        <a href="https://ig.me/m/amira_gymcenter" target="_blank" rel="noopener" class="btn btn-borde">Escribinos</a>
+        <a href="#planes" class="btn btn-fucsia">Ver planes →</a>
+        <a href="https://ig.me/m/amira_gymcenter" target="_blank" rel="noopener" class="btn btn-linea">Escribinos</a>
       </div>
+      <div class="hero-datos">
+        <div><strong>$30.000</strong><small>Desde, por mes</small></div>
+        <div><strong>Mini bar</strong><small>Para después de entrenar</small></div>
+        <div><strong>15%</strong><small>Off con convenios</small></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img src="img/logo.png" alt="Amira Gym" class="hero-logo">
     </div>
   </section>
 
+  <!-- CINTA -->
+  <div class="cinta" aria-hidden="true">
+    <div class="cinta-track">
+      <span>Entrená</span><span>Disfrutá</span><span>Compartí</span><span>Superate</span><span>Amira Gym</span>
+      <span>Entrená</span><span>Disfrutá</span><span>Compartí</span><span>Superate</span><span>Amira Gym</span>
+    </div>
+  </div>
+
   <!-- SERVICIOS -->
-  <section class="servicios" id="servicios">
+  <section id="servicios">
     <div class="contenedor">
-      <h2 class="titulo">¿Por qué <span class="dorado">Amira?</span></h2>
-      <p class="subtitulo">Un espacio pensado para vos, para superarte día a día.</p>
+      <div class="encabezado">
+        <div>
+          <span class="numero">01 — Servicios</span>
+          <h2>¿Por qué <span class="acento">Amira?</span></h2>
+        </div>
+        <p>Un espacio pensado para vos, donde superarte día a día.</p>
+      </div>
       <div class="grilla-3">
         <div class="card aparecer">
-          <div class="icono">🏋️‍♀️</div>
+          <div class="num">01</div>
           <h3>Entrenamiento personalizado</h3>
           <p>Clases personalizadas y llevadas por un profesor totalmente capacitado.</p>
         </div>
         <div class="card aparecer">
-          <div class="icono">🥤</div>
+          <div class="num">02</div>
           <h3>Mini bar</h3>
           <p>Un espacio para compartir algo rico después de tus entrenamientos.</p>
         </div>
         <div class="card aparecer">
-          <div class="icono">🤝</div>
+          <div class="num">03</div>
           <h3>Comunidad</h3>
           <p>Entrená, disfrutá y compartí. Convenios con escuelas deportivas y comercios del barrio.</p>
         </div>
@@ -70,30 +92,35 @@
   </section>
 
   <!-- PLANES -->
-  <section id="planes">
+  <section class="planes" id="planes">
     <div class="contenedor">
-      <h2 class="titulo">Nuestros <span class="dorado">planes</span></h2>
-      <p class="subtitulo">Pagá por adelantado y ahorrá en tu cuota mensual.</p>
+      <div class="encabezado">
+        <div>
+          <span class="numero">02 — Planes</span>
+          <h2>Elegí tu <span class="acento">plan</span></h2>
+        </div>
+        <p>Pagá por adelantado y ahorrá en tu cuota mensual.</p>
+      </div>
       <div class="planes-grilla">
         <div class="plan aparecer">
           <h3>Mes suelto</h3>
-          <div class="precio dorado">$40.000</div>
+          <div class="precio">$40.000</div>
           <p class="precio-mes">Pago mensual</p>
-          <a href="https://ig.me/m/amira_gymcenter" target="_blank" rel="noopener" class="btn btn-borde">Quiero este</a>
+          <a href="https://ig.me/m/amira_gymcenter" target="_blank" rel="noopener" class="btn btn-linea">Quiero este</a>
         </div>
         <div class="plan destacado aparecer">
           <span class="badge">Más elegido</span>
           <h3>Trimestral</h3>
-          <div class="precio dorado">$102.000</div>
+          <div class="precio">$102.000</div>
           <p class="precio-mes">Equivale a <strong>$34.000 / mes</strong></p>
-          <a href="https://ig.me/m/amira_gymcenter" target="_blank" rel="noopener" class="btn btn-dorado">Quiero este</a>
+          <a href="https://ig.me/m/amira_gymcenter" target="_blank" rel="noopener" class="btn btn-fucsia">Quiero este</a>
         </div>
         <div class="plan aparecer">
           <span class="badge">Mayor ahorro</span>
           <h3>Semestral</h3>
-          <div class="precio dorado">$180.000</div>
+          <div class="precio">$180.000</div>
           <p class="precio-mes">Equivale a <strong>$30.000 / mes</strong></p>
-          <a href="https://ig.me/m/amira_gymcenter" target="_blank" rel="noopener" class="btn btn-borde">Quiero este</a>
+          <a href="https://ig.me/m/amira_gymcenter" target="_blank" rel="noopener" class="btn btn-linea">Quiero este</a>
         </div>
       </div>
       <p class="nota">* Precios de preventa. Consultá valores vigentes por mensaje.</p>
@@ -103,8 +130,13 @@
   <!-- PROMO LANZAMIENTO -->
   <section class="promo" id="promo">
     <div class="contenedor">
-      <h2 class="titulo">Promo <span class="dorado">lanzamiento</span></h2>
-      <p class="subtitulo">Entrenar acompañado sale menos 🔥</p>
+      <div class="encabezado">
+        <div>
+          <span class="numero">03 — Promo</span>
+          <h2>Promo lanzamiento</h2>
+        </div>
+        <p>Entrenar acompañado sale menos. Traé a tu amiga, amigo o a toda la familia.</p>
+      </div>
       <div class="promo-grilla">
         <div class="promo-item aparecer">
           <div class="icono">🏋️</div>
@@ -129,10 +161,15 @@
   </section>
 
   <!-- BENEFICIOS -->
-  <section class="beneficios" id="beneficios">
+  <section id="beneficios">
     <div class="contenedor">
-      <h2 class="titulo">Beneficios <span class="dorado">exclusivos</span></h2>
-      <p class="subtitulo">Si sos cliente o miembro de alguno de estos lugares, tenés descuento en tu cuota mensual en Amira Gym.</p>
+      <div class="encabezado">
+        <div>
+          <span class="numero">04 — Beneficios</span>
+          <h2>Beneficios <span class="acento">exclusivos</span></h2>
+        </div>
+        <p>Si sos cliente o miembro de alguno de estos lugares, tenés descuento en tu cuota mensual.</p>
+      </div>
       <div class="convenios">
         <div class="convenio aparecer"><strong>Peluquería Unisex Ganesha</strong><span>15% OFF</span></div>
         <div class="convenio aparecer"><strong>Díaz Barber</strong><span>Descuento especial</span></div>
@@ -141,22 +178,30 @@
         <div class="convenio aparecer"><strong>Esquina Vóley</strong><span>Descuento especial</span></div>
       </div>
       <div class="challenge aparecer">
-        <h3 class="dorado">Amira Gym + Challenge Language School</h3>
-        <p>Si sos miembro de Amira Gym, tenés <strong>15% de descuento</strong> en la cuota mensual de Challenge. Solo presentá un comprobante que acredite que sos socio activo.</p>
+        <div class="porcentaje">15%</div>
+        <div>
+          <h3>Amira Gym + Challenge Language School</h3>
+          <p>Si sos miembro de Amira Gym, tenés 15% de descuento en la cuota mensual de Challenge. Solo presentá un comprobante que acredite que sos socio activo.</p>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- UBICACIÓN -->
-  <section id="ubicacion">
+  <section class="ubicacion" id="ubicacion">
     <div class="contenedor">
-      <h2 class="titulo">¿Dónde <span class="dorado">estamos?</span></h2>
-      <p class="subtitulo">Te esperamos en Villa Carmela.</p>
+      <div class="encabezado">
+        <div>
+          <span class="numero">05 — Ubicación</span>
+          <h2>¿Dónde <span class="acento">estamos?</span></h2>
+        </div>
+        <p>Te esperamos en Villa Carmela.</p>
+      </div>
       <div class="ubicacion-grilla">
         <ul class="datos aparecer">
           <li><span class="icono">📍</span><div><strong>Dirección</strong>Av. Los Sauces 161, arriba del Salón Alejandro I</div></li>
           <li><span class="icono">🏙️</span><div><strong>Zona</strong>Villa Carmela, Tucumán</div></li>
-          <li><span class="icono">📲</span><div><strong>Contacto</strong><a href="https://instagram.com/amira_gymcenter" target="_blank" rel="noopener">@amira_gymcenter</a></div></li>
+          <li><span class="icono">📲</span><div><strong>Instagram</strong><a href="https://instagram.com/amira_gymcenter" target="_blank" rel="noopener">@amira_gymcenter</a></div></li>
         </ul>
         <div class="mapa aparecer">
           <iframe src="https://www.google.com/maps?q=Avenida+Los+Sauces+161,+Villa+Carmela,+Tucum%C3%A1n&output=embed" loading="lazy" title="Mapa Amira Gym"></iframe>
@@ -168,9 +213,9 @@
   <!-- CTA -->
   <section class="cta">
     <div class="contenedor">
-      <h2>¿Listo para <span class="dorado">superarte?</span></h2>
+      <h2>¿Lista/o para <span class="acento">superarte?</span></h2>
       <p>Escribinos y empezá a entrenar en Amira Gym.</p>
-      <a href="https://ig.me/m/amira_gymcenter" target="_blank" rel="noopener" class="btn btn-dorado">Quiero sumarme</a>
+      <a href="https://ig.me/m/amira_gymcenter" target="_blank" rel="noopener" class="btn btn-fucsia">Quiero sumarme →</a>
     </div>
   </section>
 
