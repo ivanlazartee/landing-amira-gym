@@ -59,12 +59,13 @@ nav { display: flex; align-items: center; justify-content: space-between; height
 
 /* ===== Hero (celular: logo arriba, texto abajo) ===== */
 .hero { padding: 68px 0 0; display: flex; flex-direction: column; }
-.hero-visual { order: -1; background: var(--tinta); position: relative; display: flex; align-items: center; justify-content: center; min-height: 360px; padding: 40px 0; overflow: hidden; }
+.hero { background: var(--blanco); }
+.hero-visual { order: -1; background: var(--blanco); position: relative; display: flex; align-items: center; justify-content: center; min-height: 360px; padding: 40px 0; overflow: hidden; }
 /* brillo fucsia detrás del logo, centrado con left/top + translate (igual en todos los navegadores) */
-.hero-visual::after { content: ''; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 85%; max-width: 520px; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle, rgba(228, 0, 109, .35), transparent 65%); pointer-events: none; }
+.hero-visual::after { content: ''; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 85%; max-width: 520px; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle, rgba(228, 0, 109, .35), transparent 65%); pointer-events: none; display: none; }
 /* palabra AMIRA de fondo: oculta en celular para no desbalancear el logo */
 .hero-visual::before { content: 'AMIRA'; display: none; position: absolute; font-family: var(--titulos); font-size: 22vw; color: rgba(255, 255, 255, .04); bottom: -4vw; right: -2vw; line-height: 1; pointer-events: none; }
-.hero-logo { width: min(280px, 72vw); aspect-ratio: 1; border-radius: 50%; position: relative; z-index: 1; margin: 0 auto; box-shadow: 0 30px 80px rgba(0, 0, 0, .6); }
+.hero-logo { width: min(280px, 72vw); aspect-ratio: 1; border-radius: 50%; position: relative; z-index: 1; margin: 0 auto; box-shadow: none; }
 .hero-texto { display: flex; flex-direction: column; padding: 45px 5% 55px; }
 .etiqueta { display: inline-flex; align-self: flex-start; align-items: center; gap: 8px; background: var(--tinta); color: var(--blanco); font-size: .72rem; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; padding: 8px 14px; margin-bottom: 22px; }
 .etiqueta span { width: 8px; height: 8px; background: var(--fucsia); border-radius: 50%; }
@@ -191,9 +192,10 @@ footer a { color: var(--fucsia); font-weight: 600; }
 
   /* Hero dividido: texto a la izquierda, logo a la derecha */
   .hero { padding-top: 72px; min-height: 100vh; display: grid; grid-template-columns: 1.15fr 1fr; }
-  .hero-visual { order: 2; clip-path: polygon(14% 0, 100% 0, 100% 100%, 0 100%); min-height: auto; padding: 0; }
-  .hero-visual::before { display: block; }
-  .hero-logo { width: min(380px, 70%); transform: translateX(5%); } /* compensa el corte diagonal para que se vea centrado */
+  .hero { background: var(--fondo); }
+  .hero-visual { order: 2; background: var(--tinta); clip-path: polygon(14% 0, 100% 0, 100% 100%, 0 100%); min-height: auto; padding: 0; }
+  .hero-visual::before, .hero-visual::after { display: block; }
+  .hero-logo { width: min(380px, 70%); transform: translateX(5%); box-shadow: 0 30px 80px rgba(0, 0, 0, .6); } /* compensa el corte diagonal para que se vea centrado */
   .hero-texto { order: 1; justify-content: center; padding: 60px 6% 60px max(5%, calc((100vw - 1180px) / 2)); }
   .hero p { font-size: 1.1rem; }
 
